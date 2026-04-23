@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MFO.ProductAggregatorService.API/MFO.ProductAggregatorService.API.csproj" />
+    <Project Path="src/MFO.ProductAggregatorService.Application/MFO.ProductAggregatorService.Application.csproj" />
+    <Project Path="src/MFO.ProductAggregatorService.Domain/MFO.ProductAggregatorService.Domain.csproj" />
+    <Project Path="src/MFO.ProductAggregatorService.Infrastructure/MFO.ProductAggregatorService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MFO.ProductAggregatorService.IntegrationTests/MFO.ProductAggregatorService.IntegrationTests.csproj" />
+    <Project Path="tests/MFO.ProductAggregatorService.UnitTests/MFO.ProductAggregatorService.UnitTests.csproj" />
+  </Folder>
+</Solution>
